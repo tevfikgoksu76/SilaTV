@@ -1,17 +1,16 @@
 {
-  "versionCode": 80,
-  "versionName": "5.0.3",
-  "releaseDate": "2027-01-01",
-  "apkUrl": "https://github.com/tevfikgoksu76/SilaTV/releases/download/v5.0.3/SILA_TV_5.0.3.apk",
-  "apkSizeBytes": 55973277,
-  "sha256": "c64c0d621a5d716fd6e9dae405c49023acbff1d013d7d3a7d870b33b92ef61f6",
+  "versionCode": 81,
+  "versionName": "5.0.4",
+  "releaseDate": "2027-01-02",
+  "apkUrl": "https://github.com/tevfikgoksu76/SilaTV/releases/download/v5.0.4/SilaTV_5.0.4.apk",
+  "apkSizeBytes": 197748668,
+  "sha256": "e129b00e18d0451ca738b962c6874305d974adc4044c712b4cebc59d3f696f89",
   "mandatory": false,
   "changes": [
-    "❤️ Favorilere ekleme sorunu giderildi | Fixed adding favorites",
-    "❤️ Favorilerden çıkarma sorunu giderildi | Fixed removing favorites",
-    "🔄 Yinelenen favoriler engellendi | Prevented duplicate favorites",
-    "⚡ Favori listesinin güncellenmesi iyileştirildi | Improved favorites list updates",
-    "🚀 Açılış hızı iyileştirildi | Improved startup speed",
-    "🛠️ Genel hata ve kararlılık iyileştirmeleri | General bug fixes and stability improvements"
+    "🎬 Yeni SilaTV eğitim videosu eklendi (9 dakika 36 saniye)",
+    "📌 Eğitim videosu ana sayfanın en üstüne taşındı",
+    "▶️ Video oynatma kontrolleri iyileştirildi",
+    "🔄 Video oynatılırken ekran koruyucunun devreye girmesi önlendi",
+    "🚀 Genel kararlılık ve kullanıcı deneyimi iyileştirmeleri"
   ]
 }
